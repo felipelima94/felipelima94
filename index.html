@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#100d18" />
+    <meta name="description" content="Felipe Lima — engenheiro de software com foco em autenticação, segurança e confiabilidade de serviços." />
+    <meta property="og:title" content="Felipe Lima · Software Engineer" />
+    <meta property="og:description" content="Construindo sistemas mais seguros e confiáveis, com foco em autenticação e plataforma." />
+    <meta property="og:type" content="website" />
+    <title>Felipe Lima · Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+      <a class="wordmark" href="#inicio" aria-label="Felipe Lima, início"><span class="wordmark-mark">f.</span><span>felipe lima</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu"><span></span><span></span></button>
+      <nav class="nav-links" id="nav-links" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#stack">Stack</a>
+        <a class="nav-contact" href="https://www.linkedin.com/in/felipelima94/" target="_blank" rel="noreferrer">Vamos conversar <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero section-wrap" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> SOFTWARE ENGINEER <span class="eyebrow-line"></span> BRASIL</p>
+          <h1 id="hero-title">Sistemas seguros.<br /><span>Serviços confiáveis.</span></h1>
+          <p class="hero-lede">Sou Felipe Lima. Trabalho na interseção entre autenticação, segurança e engenharia de plataforma — transformando problemas complexos em soluções claras e resilientes.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#projetos">Explorar projetos <span aria-hidden="true">↓</span></a><a class="button button-secondary" href="https://www.linkedin.com/in/felipelima94/" target="_blank" rel="noreferrer">Falar comigo <span aria-hidden="true">↗</span></a></div>
+          <div class="hero-footnote"><span class="mono">01 / 04</span><span>Autenticação · Segurança · Confiabilidade</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+          <div class="hero-core"><span class="core-spark">✳</span><span class="core-label">identity<br />&amp; trust</span></div>
+          <span class="orbit-tag tag-auth">AUTH <i></i></span><span class="orbit-tag tag-sec">SECURITY <i></i></span><span class="orbit-tag tag-reliability">RELIABILITY <i></i></span>
+          <span class="art-index mono">ENGINEERING / 2026</span>
+        </div>
+        <a class="scroll-cue mono" href="#projetos"><span></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section class="focus-band" aria-label="Foco profissional">
+        <div class="section-wrap focus-inner"><span class="focus-label mono">FOCO ATUAL</span><p>Construindo abstrações para <strong>Keycloak</strong>, resolvendo desafios de segurança e elevando a confiabilidade dos serviços.</p><span class="focus-symbol" aria-hidden="true">↗</span></div>
+      </section>
+
+      <section class="section-wrap projects-section" id="projetos" aria-labelledby="projects-title">
+        <div class="section-heading"><div><p class="eyebrow">TRABALHO SELECIONADO <span class="heading-rule"></span></p><h2 id="projects-title">Projetos com <span>propósito.</span></h2></div><p class="section-intro">Uma seleção de projetos públicos e experiências que mostram como gosto de resolver problemas.</p></div>
+        <div class="project-grid">
+          <article class="project-card project-kafka">
+            <div class="project-visual kafka-visual" aria-hidden="true"><div class="visual-top"><span>EVENT STREAM</span><span>01 — JAVA</span></div><div class="stream-flow"><span class="stream-node">producer</span><span class="stream-arrow">······›</span><span class="stream-node stream-node-bright">topic</span><span class="stream-arrow">······›</span><span class="stream-node">consumer</span></div><div class="visual-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="project-body"><div class="project-kicker"><span>01 / EVENTOS</span><span class="project-status"><i></i> OPEN SOURCE</span></div><h3>Kafka Messages Producer</h3><p>Um produtor de mensagens em Java para Apache Kafka, pensado para simplificar o envio de eventos em pipelines de dados.</p><div class="tag-list"><span>Java</span><span>Apache Kafka</span></div><a class="project-link" href="https://github.com/felipelima94/kafka-messages-producer" target="_blank" rel="noreferrer">Ver código no GitHub <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card project-crawler">
+            <div class="project-visual crawler-visual" aria-hidden="true"><div class="visual-top"><span>DATA COLLECTION</span><span>02 — PYTHON</span></div><div class="crawler-window"><div class="window-bar"><i></i><i></i><i></i><span>crawler / output</span></div><div class="terminal-lines"><p><b>$</b> python crawler.py</p><p class="terminal-muted">[init] starting collection</p><p class="terminal-highlight">[fetch] page 01 ........ ok</p><p class="terminal-highlight">[parse] records found .. 128</p><p class="terminal-cursor">[done] <i></i></p></div></div></div>
+            <div class="project-body"><div class="project-kicker"><span>02 / COLETA DE DADOS</span><span class="project-status"><i></i> PROJETO ACADÊMICO</span></div><h3>Digitaliza Crawler</h3><p>Um crawler desenvolvido como projeto de conclusão de curso, com foco em automatizar a coleta de dados na web.</p><div class="tag-list"><span>Python</span><span>Web crawler</span></div><a class="project-link" href="https://github.com/felipelima94/digitaliza-crawler" target="_blank" rel="noreferrer">Ver código no GitHub <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+        <div class="github-note"><span class="github-note-icon" aria-hidden="true">⌘</span><p>Mais experimentos e código aberto no meu perfil.</p><a href="https://github.com/felipelima94" target="_blank" rel="noreferrer">Explorar GitHub <span aria-hidden="true">↗</span></a></div>
+      </section>
+
+      <section class="about-section" id="sobre" aria-labelledby="about-title">
+        <div class="section-wrap about-layout"><div class="about-title"><p class="eyebrow">UM POUCO SOBRE MIM <span class="heading-rule"></span></p><h2 id="about-title">Engenharia com<br /><span>intenção.</span></h2><div class="about-stamp" aria-hidden="true"><span>THINK<br />SECURELY</span><b>✳</b></div></div><div class="about-copy"><p class="about-lede">Gosto de entender o problema por inteiro antes de escolher a ferramenta.</p><p>Minha trajetória combina desenvolvimento de software com curiosidade por segurança e sistemas distribuídos. Hoje, meu foco está em autenticação: criar interfaces de abstração para Keycloak, investigar problemas de segurança e ajudar serviços a funcionar com mais confiabilidade.</p><p>Sou formado em Ciência da Computação pela UNIP, onde também representei o curso compartilhando experiências e projetos. Sigo aprendendo e buscando desafios em engenharia de backend, plataforma e identidade.</p><div class="about-facts"><div><span class="fact-label">FORMAÇÃO</span><strong>Ciência da Computação</strong><small>Universidade Paulista · UNIP</small></div><div><span class="fact-label">IDIOMAS</span><strong>Português · Inglês · Francês</strong><small>Nativo · Proficiente · Aprendendo</small></div></div></div></div>
+      </section>
+
+      <section class="section-wrap stack-section" id="stack" aria-labelledby="stack-title"><div class="section-heading"><div><p class="eyebrow">FERRAMENTAS DO DIA A DIA <span class="heading-rule"></span></p><h2 id="stack-title">Stack &amp; <span>habilidades.</span></h2></div><p class="section-intro">Tecnologias que uso para construir, integrar e manter serviços confiáveis.</p></div><div class="stack-grid"><article class="stack-card"><span class="stack-number mono">01</span><div class="stack-icon">{ }</div><h3>Linguagens</h3><p>Construção de serviços e automações.</p><div class="stack-chips"><span>Java</span><span>Go</span><span>Python</span></div></article><article class="stack-card"><span class="stack-number mono">02</span><div class="stack-icon">◈</div><h3>Identidade &amp; segurança</h3><p>Autenticação, abstrações e proteção de serviços.</p><div class="stack-chips"><span>Keycloak</span><span>Segurança</span></div></article><article class="stack-card"><span class="stack-number mono">03</span><div class="stack-icon">⌘</div><h3>Plataforma</h3><p>Operação e integração de sistemas distribuídos.</p><div class="stack-chips"><span>Kubernetes</span><span>Docker</span><span>Apache Kafka</span></div></article></div></section>
+
+      <section class="contact-section"><div class="section-wrap contact-inner"><div><p class="eyebrow">PRÓXIMO PASSO <span class="heading-rule"></span></p><h2>Vamos construir<br /><span>algo confiável?</span></h2></div><div class="contact-side"><p>Aberto a conversas sobre engenharia de software, backend, segurança e oportunidades que valorizem sistemas bem construídos.</p><a class="button button-light" href="https://www.linkedin.com/in/felipelima94/" target="_blank" rel="noreferrer">Conectar no LinkedIn <span aria-hidden="true">↗</span></a></div><span class="contact-orbit" aria-hidden="true">✳</span></div></section>
+    </main>
+    <footer class="site-footer section-wrap"><a class="wordmark" href="#inicio"><span class="wordmark-mark">f.</span><span>felipe lima</span></a><span class="footer-note">Feito com intenção <span aria-hidden="true">✳</span></span><div class="footer-links"><a href="https://github.com/felipelima94" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/felipelima94/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div><span class="copyright">© <span id="year">2026</span> Felipe Lima</span></footer>
+  </body>
+</html>

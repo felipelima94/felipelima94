@@ -1,18 +1,17 @@
 # 👋 Hello, I'm Felipe Lima!
 
-I'm a **Software Engineer**. I’m passionate about building robust systems, exploring new technologies, and sharing knowledge with my team and community. I thrive on challenges that push me to grow and inspire others to do the same!
+I'm a **Software Engineer** focused on **security and authentication** at a company specializing in agricultural automation. I primarily work with **Java, Go, and Python** and use **Keycloak, Kubernetes, Apache Kafka, and Docker**.
 
 ## 🚀 About Me
-- 💻 Currently working on scalable solutions with **Kubernetes**, **Kafka**, and more at Solinftec.
 - 🌱 Always learning and researching innovative tech to improve reliability and performance.
 - 🎓 Computer Science enthusiast with a degree from Unip, where I represented the program to share insights about coursework and projects.
 - 🌍 Fluent in **Portuguese**, proficient in **English**, and learning **French**.
 - ⚡ Fun fact: I love turning complex problems into simple, elegant solutions, often with a coffee in hand ☕!
 
 ## 🛠️ Skills & Tools
-- **Languages**: Python, Java, PHP
-- **Technologies**: Kubernetes, Kafka, Docker, XAML
-- **Focus Areas**: System Reliability, Message Queues, Web Development, Automation
+- **Languages**: Java, Go, Python
+- **Tools & Platforms**: Keycloak, Kubernetes, Apache Kafka, Docker
+- **Focus Areas**: Security, Authentication, System Reliability
 
 ## 🌟 Featured Projects
 - **[kafka-messages-producer](https://github.com/felipelima94/kafka-messages-producer)**: A Java-based message producer for Kafka, streamlining data pipelines.
@@ -20,7 +19,6 @@ I'm a **Software Engineer**. I’m passionate about building robust systems, exp
 
 ## 📊 GitHub Stats
 ![Felipe's GitHub Stats](https://github-readme-stats.vercel.app/api?username=felipelima94&show_icons=true&theme=dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=felipelima94&layout=compact&theme=dark)
 
 ## 🤝 Connect With Me
 - 💼 LinkedIn: [felipelima94](https://www.linkedin.com/in/felipelima94/)
